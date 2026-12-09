@@ -1,0 +1,13 @@
+
+.foto {
+    text-align: center;
+    margin-top: 4px;
+    margin-top: 4px;
+}
+
+.foto img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
